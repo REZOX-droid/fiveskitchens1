@@ -1,0 +1,9 @@
+{
+  "builds": [
+    { "src": "api.js", "use": "@vercel/node" },
+    { "src": "!(api.js)", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/chat", "dest": "/api.js" }
+  ]
+}
